@@ -1,3 +1,10 @@
+## [2.11.9](https://github.com/MSpiechowicz/harness-useful-dashboard/compare/v2.11.8...v2.11.9) (2026-11-30)
+
+
+### Bug Fixes
+
+* update built-in model prices ([1ca78a8](https://github.com/MSpiechowicz/harness-useful-dashboard/commit/1ca78a8c36861cb47dec571eb91fca997b2ecc68))
+
 ## [2.11.8](https://github.com/MSpiechowicz/harness-useful-dashboard/compare/v2.11.7...v2.11.8) (2026-11-23)
 
 
